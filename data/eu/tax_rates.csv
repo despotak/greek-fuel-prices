@@ -5652,3 +5652,6 @@ date,country,fuel,tax,value,unit
 2026-11-17,HR,euro95,excise,0.45731,national currency per litre
 2026-11-23,PT,diesel,excise,0.28808,national currency per litre
 2026-11-23,PT,euro95,excise,0.46785,national currency per litre
+2026-11-30,HR,diesel,excise,0.31,national currency per litre
+2026-11-30,PT,diesel,excise,0.29845,national currency per litre
+2026-11-30,PT,euro95,excise,0.4748,national currency per litre
