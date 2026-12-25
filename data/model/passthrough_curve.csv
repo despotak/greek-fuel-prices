@@ -7,7 +7,7 @@ heating_oil,refinery,4,0.46
 heating_oil,refinery,5,0.546
 heating_oil,refinery,6,0.63
 heating_oil,refinery,7,0.642
-heating_oil,refinery,8,0.655
+heating_oil,refinery,8,0.654
 heating_oil,refinery,9,0.647
 heating_oil,refinery,10,0.669
 heating_oil,refinery,11,0.676
@@ -96,12 +96,12 @@ unleaded95,refinery,5,0.76
 unleaded95,refinery,6,0.523
 unleaded95,refinery,7,0.84
 unleaded95,refinery,8,0.865
-unleaded95,refinery,9,0.86
+unleaded95,refinery,9,0.859
 unleaded95,refinery,10,0.882
 unleaded95,refinery,11,0.877
 unleaded95,refinery,12,0.899
 unleaded95,refinery,13,0.895
-unleaded95,refinery,14,0.861
+unleaded95,refinery,14,0.86
 unleaded95,pump,0,0.247
 unleaded95,pump,1,0.379
 unleaded95,pump,2,0.459
